@@ -17,7 +17,7 @@ Project documents and technical documents are stored in the project wiki on GitH
 Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
-- [Vision and Scope](../../wiki/Vision-and-Scope) statement
+- [[Vision and Scope]] statement 
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
