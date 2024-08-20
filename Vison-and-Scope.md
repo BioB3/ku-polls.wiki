@@ -1,6 +1,7 @@
 # KU Polls Vision and Scope
 
-Author:  Phasin Sae-ngow 
+Author:  Phasin Sae-ngow
+
 Revised: 20-8-2024
 
 ## Background
