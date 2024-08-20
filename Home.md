@@ -1,6 +1,8 @@
 # KU Polls Wiki
-A wiki page containing the project documentation and project plan
-
+A wiki page containing the project documentation and iteration plans
+## Documents
 * [[Vison and Scope]]
 * [[Requirements]]
 * [[Project Plan]]
+## Iteration Plan
+* TBA
