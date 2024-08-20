@@ -8,7 +8,7 @@ on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+The development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
 
@@ -17,7 +17,7 @@ Project documents and technical documents are stored in the project wiki on GitH
 Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
-- [Vision and Scope](../../wiki/Vision%20and%20Scope) statement
+- [Vision and Scope](../../wiki/Vision-and-Scope) statement
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
@@ -40,7 +40,7 @@ Each iteration starts on Monday and ends on Sunday.
 - *GitHub Flow* is used to manage code. 
   - For each iteration a new branch is created from `main` and work is committed to that branch.
   - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
-  - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. 
+  - When the work is satisfactory, the branch is merged into `main` and the Pull Request is closed. 
     - *Note: GitHub can do both of these in one click.*
 - Defects and other issues are recorded in a GitHub *Issue Tracker*.
   - *Note: GitHub can automatically add Tasks to the issue tracker too.*
@@ -57,12 +57,12 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Learn fundamentals of creating a web application using Django. |
+|     1     | Learn the fundamentals of creating a web application using Django. |
 |           | App displays a list of recent poll questions. |
-|           | Detail page for each poll question displays the question and a list of choices.|
-|           | Visitor can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
+|           | The detail page for each poll question displays the question and a list of choices.|
+|           | Visitors can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
 |           | The poll questions, responses, and vote count are saved in a database.|
-|           | A UML class diagram of the domain model is added to project wiki. |
+|           | A UML class diagram of the domain model is added to the project wiki. |
 |     2     | Apply page styling using CSS. |
 |           | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
@@ -72,7 +72,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
 |     4     | Create data fixtures to initialize users and polls data.|
-|           | Ensure application is runnable on different operating systems. |
+|           | Ensure the application is runnable on different operating systems. |
 |           | Create and test installation instructions. |
 |           | Review, document, and cleanup all code. |
 
@@ -80,15 +80,15 @@ Each iteration starts on Monday and ends on Sunday.
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Application displays a list of active poll questions and detail pages with the choices available for each question. |
+|     1     | The application displays a list of active poll questions and detail pages with the choices available for each question. |
 |           | A visitor can select and submit a choice ("vote") for a poll question. |
-|           | Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts. |
+|           | The application correctly shows the total "votes" for each choice in each poll. The results are persistent across app restarts. |
 |           | Domain model established and recorded in wiki as a UML diagram. |
-|     2     | Navigation links allow access to any page without using browser "back" button. |
+|     2     | Navigation links allow access to any page without using the browser "back" button. |
 |           | A visitor can view poll results without voting. |
-|           | Sensitive configuration parameters and secret can be modified without changing the source code. |
+|           | Sensitive configuration parameters and secrets can be modified without changing the source code. |
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
-|     4     | Application runs on platforms meeting the software requrements. |
+|     4     | The application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
