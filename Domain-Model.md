@@ -7,3 +7,12 @@ There are 2 classes, `Question` and `Choice`.
 * `Choice` represents a choice for visitors to choose. It has choice_text and votes as attributes.
 
 A `Question` can have multiple `Choice` associated but `Choice` is related to only one `Question`.
+
+### Iteration 3
+![Iteration 3 Domain model](https://github.com/user-attachments/assets/e2473a76-5731-48ed-8dd7-5e25ae0ea927)
+
+```
+def votes(choice: Choice) -> int:
+    """Return the total number of votes for a choice."""
+    return Vote.objects.filter(choice=Choice).count()
+```
