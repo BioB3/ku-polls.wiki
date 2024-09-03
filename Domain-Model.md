@@ -9,8 +9,11 @@ There are 2 classes, `Question` and `Choice`.
 A `Question` can have multiple `Choice` associated but `Choice` is related to only one `Question`.
 
 ### Iteration 3
-![Iteration 3 Domain model](https://github.com/user-attachments/assets/e2473a76-5731-48ed-8dd7-5e25ae0ea927)
+![Iteration 3 Domain model](https://github.com/user-attachments/assets/6ee61a25-c2df-4b79-99e5-7a3371c27690)
 
+2 classes are added to ensure each user gets one vote on a question, and the chosen choice is stored.
+* `User`
+* `Vote`
 ```
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
