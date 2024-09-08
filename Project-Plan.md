@@ -73,7 +73,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
 |           | Add navigation bar with links to "Login", "Logout", and "Sign-up". |
 |           | Previously selected choices are shown for users. |
-|           | Each user is only allowed one vote per poll question. |
+|           | Each user is only allowed one vote per poll question but the vote can be changed. |
 |     4     | Create data fixtures to initialize users and polls data.|
 |           | Ensure the application is runnable on different operating systems. |
 |           | Create and test installation instructions. |
@@ -93,5 +93,7 @@ Each iteration starts on Monday and ends on Sunday.
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
+|           | Previously selected choices are shown correctly for users. |
+|           | Modifying the vote is possible for users. |
 |     4     | The application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
